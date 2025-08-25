@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CQRSExample")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4eab3af3627f3949f64d7f35835da200732277a3")]
 [assembly: System.Reflection.AssemblyProductAttribute("CQRSExample")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CQRSExample")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
